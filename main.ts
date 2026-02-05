@@ -6,17 +6,10 @@ input.onButtonPressed(Button.A, function on_button_pressed_a() {
     basic.clearScreen()
 })
 let gjennomsnittshøyde_skyskraper = 0
-let Kulala_Lumpur_Tower = 0
-let MiladTower = 0
-let Oriental_Pearl_Tower = 0
-let Ostankino_Tower = 0
-let CN_Tower = 0
-let Canton_Tower = 0
-let Tokyo_Skytree = 0
-Tokyo_Skytree = 634
-Canton_Tower = 610
-CN_Tower = 554
-Ostankino_Tower = 510
-Oriental_Pearl_Tower = 468
-MiladTower = 435
-Kulala_Lumpur_Tower = 421
+let Tokyo_Skytree = 634
+let Canton_Tower = 610
+let CN_Tower = 554
+let Ostankino_Tower = 510
+let Oriental_Pearl_Tower = 468
+let MiladTower = 435
+let Kulala_Lumpur_Tower = 421
